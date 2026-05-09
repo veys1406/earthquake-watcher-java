@@ -1,4 +1,4 @@
-package data_assignment2;
+
 /*
  * Copyright 2014, Michael T. Goodrich, Roberto Tamassia, Michael H. Goldwasser
  *

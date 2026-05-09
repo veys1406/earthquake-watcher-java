@@ -48,8 +48,8 @@ distance(watcher, earthquake) < 2 × magnitude³
 Rename your input files to match the hardcoded names in `Driver.java` (`2-earthquake-file`, `2-watcher-file`), then:
 
 ```
-javac data_assignment2/*.java
-java data_assignment2.Driver
+javac *.java
+java Driver
 ```
 
 ## Sample Output

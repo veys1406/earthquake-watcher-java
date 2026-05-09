@@ -1,4 +1,4 @@
-package data_assignment2;
+
 /**
 * A basic singly linked list implementation.
 *

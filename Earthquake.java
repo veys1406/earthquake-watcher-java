@@ -1,4 +1,4 @@
-package data_assignment2;
+
 //Bu classın amacı, oluşan depremlerin bilgilerini tutan Earthquake objelerini oluşturmaktır.Sadece verileri tutar herhangi bir işlem yapmaz
 public class Earthquake {
     private int id;// Depremin id numarası

@@ -1,4 +1,4 @@
-package data_assignment2;
+
 //Bu classın amacı, oluşturulan watcherların bilgilerini tutan Watcher objelerini oluşturmaktır.Sadece verileri tutar herhangi bir işlem yapmaz
 public class Watcher {
     private String name;//Watcherin isim bilgisi
